@@ -1,0 +1,11 @@
+[project]
+name = "dateinfo-cli"
+version = "0.1.0"
+description = "Report weekday and ISO week details for a range of dates."
+requires-python = ">=3.11"
+authors = [{ name = "Noah Walker" }]
+license = { text = "MIT" }
+readme = "README.md"
+
+[project.scripts]
+dateinfo = "dateinfo.cli:main"
